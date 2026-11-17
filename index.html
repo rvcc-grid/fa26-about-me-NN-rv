@@ -110,6 +110,44 @@
 
         </article>
 
+        <section id="contact">
+
+            <h2>Contact</h2>
+
+            <form action="https://api.web3forms.com/submit" method="post">
+
+                <fieldset>
+
+                    <legend>Contact Form</legend>
+
+                    <input type="text" name="name" placeholder="Write your name" required>
+
+                    <input type="text" name="email" placeholder="Write your e-mail" required>
+
+                    Male: <input type="radio" name="gender" value="Male">
+
+                    Female: <input type="radio" name="gender" value="Female">
+
+                    Other: <input type="radio" name="gender" value="Other" checked>
+
+                    <textarea name="message" placeholder="Write a message" required></textarea>
+
+                    <input type="hidden" name="access_key" value="639cc7d9-cf4a-49b4-ab35-b1380a8b3fb8">
+
+                    <input type="hidden" name="subject" value="New message from my About Me page">
+
+                    <input type="hidden" name="redirect" value="https://rvcc-grid.github.io/fa26-about-me-NN-rv/thanks.html">
+
+                    <div data-class="h-captcha" data-captcha="true"></div>
+
+                    <button type="submit">Submit Form</button>
+
+                </fieldset>
+
+            </form>
+
+        </section>
+
     </main>
 
     <footer>
@@ -117,6 +155,8 @@
     ©2026 - Nikos Nalliannan
 
     </footer>
+
+    <script src="https://web3forms.com/client/script.js" async defer></script>
 
 </body>
 </html>
