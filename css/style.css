@@ -1,4 +1,4 @@
-/* Floor 9 Body */
+/* Floor 10 Body */
 body {
     font-family:"Comic Relief";
     background-color: #3227C9;
@@ -14,7 +14,7 @@ h2 {
     margin: .1em;
 }
 
-/* Floor 8 Header */
+/* Floor 9 Header */
 
 header {
     text-align: center;
@@ -27,7 +27,7 @@ header img {
     padding: 15px;
 }
 
-/* Floor 7 Me */
+/* Floor 8 Me */
 
 #me {
     background-color: #3E3A8A;
@@ -42,7 +42,7 @@ header img {
     height: auto;
 }
 
-/* Floor 6 Bio */
+/* Floor 7 Bio */
 
 #bio {
     text-align: center;
@@ -50,7 +50,7 @@ header img {
     padding-top: 1rem;
 }
 
-/* Floor 5 Hobbies */
+/* Floor 6 Hobbies */
 
 #hobbies {
     margin: 10px;
@@ -68,7 +68,7 @@ header img {
     color: #35a3a3;
 }
 
-/* Floor 4 Video */
+/* Floor 5 Video */
 
 #video {
     text-align: center;
@@ -82,7 +82,7 @@ header img {
     border-radius: 20px;
 }
 
-/* Floor 3 Gallery */
+/* Floor 4 Gallery */
 
 #gallery {
     text-align: center;
@@ -101,7 +101,7 @@ header img {
     color: lavender;
 }
 
-/* Floor 2 Literature */
+/* Floor 3 Literature */
 
 #lit {
     background-color: #3a5d8a;
@@ -113,10 +113,17 @@ header img {
     text-align: left;
 }
 
-/* Floor 1.5 Contact*/
+/* Floor 2 Contact*/
 
 #contact {
     text-align: center;
+}
+
+#contact fieldset {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
 }
 
 /* Floor 1 Footer */
