@@ -46,7 +46,7 @@ header img {
 
 #bio {
     text-align: center;
-    color: #87ceeb;
+    color: #35a3a3;
     padding-top: 1rem;
 }
 
@@ -98,7 +98,7 @@ header img {
 }
 
 #gallery figure figcaption:nth-child(even){
-    color: lavender;
+    color: whitesmoke;
 }
 
 /* Floor 3 Literature */
