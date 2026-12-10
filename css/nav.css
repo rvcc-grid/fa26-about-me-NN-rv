@@ -62,7 +62,8 @@ main {
 
 .navbar-links a {
     color: whitesmoke;
-    background-color: #3227C9;
+    background-color: #3E3A8A;
+    border-radius: 10px;
     font-size: 1.5rem;
     padding: 0.5rem 1.25rem;
     letter-spacing: 2px;
