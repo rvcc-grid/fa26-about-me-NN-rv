@@ -117,10 +117,43 @@ header img {
 }
 
 #lit img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+}
+
+#lit .image-box {
+    position: relative;
+    display: inline-block;
     width: 100%;
     max-width: 400px;
-    height: auto;
+    margin: 0 auto;
     border: 4px solid #3227C9;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+#lit .overlay {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    background-color: #3227C9;
+    pointer-events: none;
+}
+
+#lit .image-box:hover .overlay {
+    opacity: 1;
+}
+
+#lit .text {
+    color: #85ddc3;
+    font-size: 20px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
 }
 
 /* Floor 2 Contact*/
