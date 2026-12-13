@@ -15,3 +15,13 @@ This is my about me project made for my web development class. The project inclu
 Now I have a general color scheme I used for my about me project and the main colors hexs I used are "#3227C9, #C9AE22, #85DDC3, etc".
 
 # Citations
+
+Sites that I got resources and help from are
+
+"https://unsplash.com/"
+
+"https://www.w3schools.com/"
+
+"https://getavataaars.com/"
+
+"https://fonts.google.com/"
