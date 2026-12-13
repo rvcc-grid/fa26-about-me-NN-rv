@@ -25,7 +25,9 @@ main {
 
 .navbar {
     display: flex;
-    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
     font-size: 1.5rem;
     padding: 1rem;
 }
@@ -47,12 +49,65 @@ main {
     padding-left: 1rem;
 }
 
+/* mobile hamburger toogle */
+
+.nav-toggle {
+    display: none;
+}
+
+.hamburger {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    padding: 0.5rem;
+}
+
+.hamburger span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: #C9AE22;
+    border-radius: 2px;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
 /* navigation list */
+
+.navbar-links {
+    display: none;
+    width: 100%;
+}
+
+.navbar-links ul {
+    padding: 0;
+    margin: 0.5rem 0 0;
+}
 
 .navbar-links li {
     list-style: none;
     display: block;
     padding: 0.5em 0;
+}
+
+/* show menu when checkbox is checked */
+
+.nav-toggle:checked ~ .navbar-links {
+    display: block;
+}
+
+/* animate hamburger into an "X" when open */
+
+.nav-toggle:checked + .hamburger span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+}
+
+.nav-toggle:checked + .hamburger span:nth-child(2) {
+    opacity: 0;
+}
+
+.nav-toggle:checked + .hamburger span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
 }
 
 /*  
@@ -88,14 +143,37 @@ such that no text wraps
 
 @media screen and (min-width: 60rem) {
 
-    .navbar {
-        flex-direction: row;
-        justify-content: space-between;
+    .hamburger {
+        display: none;
     }
 
-    .navbar ul {
-        display: flex;
+    .navbar {
+        flex-wrap: nowrap;
+        flex-direction: row;
         justify-content: space-between;
+        align-items: center;
+    }
+
+    .navbar-links {
+        display: block;
+        width: auto;
+    }
+
+    .navbar-links ul {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 0.5rem;
+        margin: 0;
+        padding: 0;
+    }
+
+    .navbar-links li {
+        padding: 0;
+    }
+
+    .navbar-links a {
+        white-space: nowrap;
     }
 
 }
