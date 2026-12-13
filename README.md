@@ -29,3 +29,5 @@ Sites that I got resources and help from are
 "https://fonts.google.com/"
 
 # Licenses
+
+Mainly the unsplash free license for the picture in the blog.
