@@ -6,28 +6,38 @@ Nikos Nalliannan
 
 https://rvcc-grid.github.io/fa26-about-me-NN-rv/
 
-# Description
+## Description
 
-This is my about me project made for my web development class. The project includes my avatar I made form avataars, pictures of what I like, and a biography and list of some hobbies about myself. I put a lot of effort in this project so I hope you enjoy it.
+This is my "About Me" project made for my Web Development I class. The project includes my avatar made from Avataaars, pictures of what I like, a biography, and a list of my hobbies. I put a lot of effort into this project, so I hope you enjoy it.
 
-The initials logo was created using "paint.net".
+The initials logo was created using "Paint.NET".
 
-# Color Scheme
+## Color Scheme
 
-Now I have a general color scheme I used for my about me project and the main colors hexs I used are "#3227C9, #C9AE22, #85DDC3, etc".
+The main color hex codes used throughout the project are:
+- **Main Colors:**
+  - `#3227C9` (Royal Blue — primary page background)
+  - `#3E3A8A` (Deep Indigo — main background, also used for the backgrounds of link buttons)
+  - `#C9AE22` (Gold — main color for text, main borders, and mobile hamburger icon)
+- **Secondary Colors:**
+  - `#85DDC3` (Mint — the literature section background and used for some text between bio and video)
+  - `#35A3A3` (Teal — literature borders and used for some text between bio and video)
+- **Accent / Minor Colors:**
+  - `#BE53BB` (Magenta — gallery and video borders)
+  - `whitesmoke` (Off-White — button text, captions, and form legend)
 
-# Citations
+## Navbar
 
-Sites that I got resources and help from are
+The navigation bar links directly to the main sections of the page (`#bio`, `#gallery`, `#lit`, and `#contact`) with smooth scrolling. In the mobile media state (`< 60rem`), a pure CSS hamburger icon toggles the menu open and closed and animates into an "X"; on desktop (`>= 60rem`), the links display horizontally next to the logo.
 
-"https://unsplash.com/"
+## Citations
 
-"https://www.w3schools.com/"
+Resources and tools used in this project:
+- [Unsplash](https://unsplash.com/)
+- [W3Schools](https://www.w3schools.com/)
+- [Get Avataaars](https://getavataaars.com/)
+- [Google Fonts](https://fonts.google.com/)
 
-"https://getavataaars.com/"
+## Licenses
 
-"https://fonts.google.com/"
-
-# Licenses
-
-Mainly the unsplash free license for the picture in the blog.
+- Blog image licensed under the [Unsplash License](https://unsplash.com/license).

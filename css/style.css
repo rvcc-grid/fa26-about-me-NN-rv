@@ -49,7 +49,6 @@ header img {
 #bio {
     text-align: center;
     color: #35a3a3;
-    padding-top: 1rem;
 }
 
 #bio div {
@@ -165,11 +164,11 @@ header img {
 
 #contact {
     text-align: center;
-    margin: 4rem;
+    margin: 2rem 1.5rem 0.5rem 1.5rem;
 }
 
 #contact h2 {
-    padding-bottom: 2.5rem;
+    padding-bottom: 1rem;
     font-size: 3rem;
 }
 
