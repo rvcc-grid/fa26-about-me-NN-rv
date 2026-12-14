@@ -124,26 +124,28 @@
             <h2>Image Hover Effects</h2>
 
             <div>
-                <p>The "Image Hover Effect" is a visual or behavioral change such as zooming, fading, flipping, or revealing text whenever a user moves their cursor over an image, or webpage.</p>
+                <p>The "Image Hover Effect" is a visual or behavioral change such as zooming, fading, flipping, subtle motion, or revealing text whenever a user moves their cursor over an image or interactive element on a webpage. In modern web design, hover states bridge the gap between static layouts and interactive experiences. Instead of leaving visitors wondering whether a picture is clickable or what it represents, a well-crafted hover effect provides instant visual feedback that makes a page feel responsive and alive.</p>
 
-                <p>They are commonly used to add context or captions when you hover over an image.</p>
+                <p>They are commonly used to add context, titles, or captions when you hover over an image, as many different hover effects are possible. For example, online stores often use a gentle zoom or swap to a second product angle on hover, while photography portfolios and news sites frequently slide or fade in a dark overlay with a project title and short description. By keeping secondary details tucked away until a visitor points at the image, designers can maintain a clean, uncluttered grid without sacrificing useful information.</p>
 
-                <p>Many different hover effects are possible, including subtle motion. Below is an example of an image hover effect of text appearing as the image gets hidden.</p>
+                <p>Below is an example of an image hover effect where text appears as the image gets hidden. In this demonstration, the example image is spelled out using Scrabble tiles, and moving your cursor over the frame smoothly reveals the hidden label centered inside the overlay.</p>
             </div>
 
             <figure class="image-box">
                 <img src="img/design.jpg" alt="Design">
                 <div class="overlay">
-                    <div class="text">Like this</div>
+                    <div class="text">Image Hover Effect Example</div>
                 </div>
             </figure>
 
             <div>
-                <p>Now there are more complicated image hover effects out there, while the example above keeps things simple.</p>
+                <p>Now, there are much more complicated image hover effects out there such as 3D card flips, multi-layered parallax shifts, or directional slide-ins while the example above intentionally keeps things simple. Even though complex animations can look impressive at first glance, simpler transitions often load faster, run more smoothly across different devices, and keep the visitor focused on the actual content rather than distracting movement. Using basic CSS properties like opacity and transition timing allows you to achieve a polished look with just a few lines of clean, maintainable code.</p>
 
-                <p>In terms of accessibility, we want to make sure everyone can clearly see what is going on when hovering over the image which is why clean, simple effects are often better to use.</p>
+                <p>For smooth performance, stick to GPU-friendly properties like transform and opacity rather than animating layout properties such as width, height, or top and left margins. Keeping transition durations short typically between 150 and 300 milliseconds feels snappy without making visitors wait for text or overlays to appear. Testing your hover effect across desktop browsers, trackpads, and mobile screens will also catch awkward timing or clipped captions before your page goes live.</p>
 
-                <p>That wraps up this showcase of an image hover effect, if you made it all the way through, thanks for reading the blog.</p>
+                <p>In terms of accessibility, we want to make sure everyone can clearly see and understand what is going on when interacting with the image, which is why clean, simple effects are often better to use. High contrast between the overlay background and the revealed text ensures the words remain easy to read, while avoiding sudden flashing or extreme motion helps visitors who may be sensitive to movement. It is also good practice to pair hover effects with keyboard focus styles and ensure touchscreen users can still access any important text, since mobile devices do not have a traditional mouse cursor.</p>
+
+                <p>That wraps up this showcase of the image hover effect. As you experiment with your own web design projects, start with clear structure and subtle motion before building toward more advanced animations. If you made it all the way through, thanks for reading this short blog.</p>
             </div>
 
         </article>

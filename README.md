@@ -2,13 +2,13 @@
 
 Nikos Nalliannan
 
-# Web addres of my live page:
+# Web address of my live page:
 
 https://rvcc-grid.github.io/fa26-about-me-NN-rv/
 
 ## Description
 
-This is my "About Me" project made for my Web Development I class. The project includes my avatar made from Avataaars, pictures of what I like, a biography, and a list of my hobbies. I put a lot of effort into this project, so I hope you enjoy it.
+This is my "About Me" project made for my Web Development I class. The project includes my avatar made from Avataaars, pictures of what I like, a biography, and a list of my hobbies. The page also features an embedded video, a literature blog, and a contact form so visitors can get in touch. Custom fonts from Google Fonts and responsive CSS layouts were used to make the site look clean across mobile, tablet, and desktop screens. I put a lot of effort into this project, so I hope you enjoy it.
 
 The initials logo was created using "Paint.NET".
 
@@ -40,4 +40,4 @@ Resources and tools used in this project:
 
 ## Licenses
 
-- Blog image licensed under the [Unsplash License](https://unsplash.com/license).
+- Blog image licensed under the [Unsplash License](https://unsplash.com/license)
